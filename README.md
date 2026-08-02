@@ -45,10 +45,10 @@ Discover nearby merchants using **Google Places API**.
 ### Screenshots
 
 <p align="center">
-<img src="docs/merchant_finder.jpg" width="220"/>
-<img src="docs/merchant_finder_search.jpg" width="220"/>
-<img src="docs/merchant_finder_widget_swipe_left.jpg" width="220"/>
-<img src="docs/merchant_finder_acquired.jpg" width="220"/>
+<img src="screenshots/merchant_finder.jpg" width="220"/>
+<img src="screenshots/merchant_finder_search.jpg" width="220"/>
+<img src="screenshots/merchant_finder_widget_swipe_left.jpg" width="220"/>
+<img src="screenshots/merchant_finder_acquired.jpg" width="220"/>
 </p>
 
 ---
@@ -69,7 +69,7 @@ Instead of manually entering coordinates, Atlas automatically captures the user'
 ### Screenshot
 
 <p align="center">
-<img src="docs/add_custom_merchant.jpg" width="240"/>
+<img src="screenshots/add_custom_merchant.jpg" width="240"/>
 </p>
 
 ---
@@ -93,10 +93,10 @@ Albums may also be used to divide work among multiple acquisition officers.
 ### Screenshots
 
 <p align="center">
-<img src="docs/route.jpg" width="220"/>
-<img src="docs/route_extend.jpg" width="220"/>
-<img src="docs/route_widget_swipe_left.jpg" width="220"/>
-<img src="docs/route_mark_as_irrelevant.jpg" width="220"/>
+<img src="screenshots/route.jpg" width="220"/>
+<img src="screenshots/route_extend.jpg" width="220"/>
+<img src="screenshots/route_widget_swipe_left.jpg" width="220"/>
+<img src="screenshots/route_mark_as_irrelevant.jpg" width="220"/>
 </p>
 
 ---
@@ -117,7 +117,7 @@ Operational notes remain attached to each merchant, preventing duplicate visits 
 ### Screenshot
 
 <p align="center">
-<img src="docs/history.jpg" width="240"/>
+<img src="screenshots/history.jpg" width="240"/>
 </p>
 
 ---
@@ -145,7 +145,7 @@ Large imports include:
 ### Screenshot
 
 <p align="center">
-<img src="docs/data_configuration.jpg" width="240"/>
+<img src="screenshots/data_configuration.jpg" width="240"/>
 </p>
 
 ---
@@ -245,9 +245,24 @@ No proprietary merchant data is included.
 
 
 ---
+## 🔑 Google Maps API Key
 
-<div align="center">
+Atlas requires a Google Maps API key to enable merchant discovery and map-related features.
 
-**Built with Flutter**
+Run the application with:
 
-</div>
+```bash
+flutter run --dart-define=GOOGLE_MAPS_API_KEY=YOUR_GOOGLE_MAPS_API_KEY
+```
+
+Replace `YOUR_GOOGLE_MAPS_API_KEY` with your own API key.
+
+> **Note**
+> This repository does **not** include a Google Maps API key for security reasons.
+
+---
+
+## 📦 Prebuilt APK
+
+If you simply want to explore the application without setting up a Google Maps API key, a prebuilt APK is available in the **`apk`** branch.
+
