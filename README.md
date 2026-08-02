@@ -261,8 +261,3 @@ Replace `YOUR_GOOGLE_MAPS_API_KEY` with your own API key.
 > This repository does **not** include a Google Maps API key for security reasons.
 
 ---
-
-## 📦 Prebuilt APK
-
-If you simply want to explore the application without setting up a Google Maps API key, a prebuilt APK is available in the **`apk`** branch.
-
