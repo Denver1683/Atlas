@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413694224269",
+    "project_id": "merchant-acquisitor",
+    "storage_bucket": "merchant-acquisitor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413694224269:android:8a66f6a61c681eaefcbfc4",
+        "android_client_info": {
+          "package_name": "com.example.merchant_acquisitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfwf_jY8bxm93QEllF5rcqcl_ZWvtPXrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
